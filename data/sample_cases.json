@@ -1,0 +1,17 @@
+[
+  {
+    "case_id": "hd-001",
+    "sources": [
+      "OpenAgent Studio supports PostgreSQL 16 and includes a production startup guard when NODE_ENV equals production.",
+      "Worker leases expire after 30 seconds if not renewed."
+    ],
+    "response": "OpenAgent Studio supports PostgreSQL 16 and enforces a production startup guard. Worker leases expire after 90 seconds."
+  },
+  {
+    "case_id": "hd-002",
+    "sources": [
+      "HTTP 429 indicates Too Many Requests and clients should honor the Retry-After header."
+    ],
+    "response": "HTTP 429 indicates Too Many Requests and clients should honor the Retry-After header. It also automatically upgrades connections to WebSockets."
+  }
+]
